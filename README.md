@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Dieses Projekt wird nicht mehr weiterentwickelt (deprecated).**
+> ShadowMountPlus bringt inzwischen eine eigene, integrierte GUI mit. SMPlusGui ist damit überflüssig geworden.
+> Bitte nutzt stattdessen die GUI direkt in ShadowMountPlus.
+> Das Repository bleibt zu Referenzzwecken als Archiv bestehen.
+
+
 # SMPlusGui
 
 Web-based config UI for [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) running as a PS5 payload.
